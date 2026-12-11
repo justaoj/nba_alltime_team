@@ -1,7 +1,5 @@
 # nba_alltime_team
-과제 제출물: Selecting the NBA’s All-Time Best Five Using Statistical Modeling and Monte Carlo Simulation
-
-Midterm project for 농구초급 (Seoul National University, 2026): combine your major with basketball.
+Selecting the NBA’s All-Time Best Five Using Statistical Modeling and Monte Carlo Simulation
 
 **Paper:** [`paper.pdf`](paper.pdf) (Korean, IEEE two-column, 6 pages). LaTeX source in [`paper/`](paper/).
 
