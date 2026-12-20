@@ -1,0 +1,2 @@
+# Count the LaTeX paper as documentation so GitHub shows Python as the main language
+paper/** linguist-documentation
